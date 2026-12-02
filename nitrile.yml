@@ -11,13 +11,9 @@ src:
   - Clean
 
 build:
-  foo:
+  Dec02:
     script:
       - clm:
-          main: Foo
-          target: bin/Foo
-  bar:
-    script:
-      - clm:
-          main: Bar
-          target: bin/Bar
+          main: Dec02
+          target: .lake/build/bin/Dec02
+

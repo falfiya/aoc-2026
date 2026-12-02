@@ -44,7 +44,7 @@ def test :=
 example : (test |> parse |> solve1) = 186276 := by native_decide
 
 def main : IO Unit := do
-  let handle ← IO.FS.Handle.mk "Input/Dec01.txt" IO.FS.Mode.read
+  let handle ← IO.FS.Handle.mk "Puzzle/Dec01.txt" IO.FS.Mode.read
   let raw ← handle.readToEnd
   let input := parse raw
   println! solve1 input
