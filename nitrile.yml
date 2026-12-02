@@ -1,0 +1,23 @@
+format_version: 0.4.11
+name: aoc-2026
+type: Application
+version: 20.2.6
+
+dependencies:
+  base:
+    version: ">=0.1.0"
+
+src:
+  - Clean
+
+build:
+  foo:
+    script:
+      - clm:
+          main: Foo
+          target: bin/Foo
+  bar:
+    script:
+      - clm:
+          main: Bar
+          target: bin/Bar

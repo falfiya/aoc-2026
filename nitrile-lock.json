@@ -1,0 +1,34 @@
+{
+  "packages": {
+    "linux-x64": [
+      {
+        "name": "base",
+        "version": "4.0.0"
+      },
+      {
+        "name": "base-clm",
+        "version": "1.8.0"
+      },
+      {
+        "name": "base-code-generator",
+        "version": "2.6.0"
+      },
+      {
+        "name": "base-compiler",
+        "version": "5.1.2"
+      },
+      {
+        "name": "base-lib",
+        "version": "2.18.0"
+      },
+      {
+        "name": "base-rts",
+        "version": "3.0.3"
+      },
+      {
+        "name": "base-stdenv",
+        "version": "2.2.1"
+      }
+    ]
+  }
+}
