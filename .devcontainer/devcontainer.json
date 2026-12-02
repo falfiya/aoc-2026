@@ -1,0 +1,11 @@
+{
+   "name": "Lean",
+   "image": "cleanlang/devcontainer:latest",
+   "customizations": {
+      "vscode": {
+         "extensions": [
+            "TOPSoftware.clean-vs-code"
+         ]
+      }
+   }
+}
