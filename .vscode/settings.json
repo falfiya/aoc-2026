@@ -1,0 +1,14 @@
+{
+   "files.exclude": {
+      ".vscode/": true,
+      ".devcontainer/": true,
+      ".lake/": true,
+      "Clean/Clean System Files/": true,
+      "nitrile-packages/": true,
+      "nitrile-lock.json": true,
+      "Eastwood.yml": true,
+      "lake-manifest.json": true,
+      "lean-toolchain": true,
+      
+   }
+}
