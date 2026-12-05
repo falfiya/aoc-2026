@@ -16,3 +16,7 @@ scope = "leanprover"
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
+
+[[require]]
+name = "aesop"
+scope = "leanprover-community"
